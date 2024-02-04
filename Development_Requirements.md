@@ -10,7 +10,7 @@
 9. After the clinical record is updated the system shall save the report on the database.
 10. The system shall provide the user and costumer the ability to create a new appointment if and only if that time is not selected.
 11. The system should provide visualization about the services to the user.
-12.1. 
+12.  The web application should provide a calendar on future and present appointments to the user.
 
 
 
