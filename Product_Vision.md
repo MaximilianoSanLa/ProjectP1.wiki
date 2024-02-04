@@ -3,7 +3,7 @@ The idea is a to make a service on a website that offers the opportunity to admi
 
 ## Target Gruop
 * USERS: Veterinaries.
-* COSTUMER: owners of pets.
+* COSTUMER: Owners of pets.
 
 ## Needs
 1. Administration of clinical record.
