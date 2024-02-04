@@ -8,7 +8,7 @@
 7. If the user or costumer is not signed in then the system shall send the user or client to the credentials page within 5 seconds.
 8. The system shall provide the user the ability to visualize appointments.
 9. After the clinical record is updated the system shall save the report on the database.
-10. The system shall provide the user and costumer the ability to create a new appointment you can create a new appointment if and only if that time is not selected.
+10. The system shall provide the user and costumer the ability to create a new appointment if and only if that time is not selected.
 
 
 
