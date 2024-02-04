@@ -1,4 +1,4 @@
-# REQUIREMENT:
+# REQUIREMENTS:
 1. If the user or client is not signed up then the system shall send the user or client to the credentials page within 5 seconds.
 2. After the profile of a mascot is created the system shall create a clinical record for the mascot.
 3. The system shall provide the user the ability to create a report if and only if the mascot is registered for the last appointment.
