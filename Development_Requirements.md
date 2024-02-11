@@ -10,5 +10,71 @@
 9. After the clinical record is updated the system shall save the report on the database.
 10. The system shall provide the user and costumer the ability to create a new appointment with a veterinarian if and only if that time is not selected.
 11. The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user.
-12.  The web application should provide a calendar on future and present appointments to the user.
-13. 
+12. The web application should provide a calendar on future and present appointments to the user.
+13. If the client had an appointment with the user then the system should provide the client the ability to make a review on that appointment.
+14. The system could provide the clients recommendations about the services users offer with higher scores on their reviews.
+15. The system could provide the users with the ability to generate a resume about  the service(s) they offer.
+16. The system could provide the user with the ability to show their specialty in their profile.
+17. The system could create a predictive model on the amount of clients every day in a month for the user.
+18. The system could notify the client about certain medications the pet needs.
+19. The system could let the client upload a picture of their pet on the pet's profile.
+20. If the user enters incorrect credentials during sign in then the system could display an authentication error message.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
