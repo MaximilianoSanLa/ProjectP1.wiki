@@ -1,4 +1,4 @@
-# REQUIREMENTS:
+# REQUIREMENTS PRIORITIZED:
 1. If the user or costumer is not signed up then the system shall show the user or client the credentials page.
 2. After the profile of a pet is created the system shall create a clinical record for the pet.
 3. While a pet is in middle of an appointment the system shall provide the user the ability to create a report for that pet.
