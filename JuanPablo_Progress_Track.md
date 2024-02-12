@@ -1,2 +1,5 @@
 ## WEEK 2: 
 Last week I installed Django and I began to study how works this framework, this week we defined with my team the work requirements in order to start the develop our web page, next week I will be starting to work on this requirements.
+
+## WEEK 3:
+Last week, we worked with my team about the requirements. This week, we worked on the domain model, class model for databases and on delivery 1. Next week, I will be starting to work the coding of the website. We had no problem this week with the project.
