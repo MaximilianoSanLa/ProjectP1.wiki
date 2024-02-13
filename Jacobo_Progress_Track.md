@@ -4,3 +4,4 @@ Last week we thought about the idea of our project and wrote down the things it 
 # Week 2: (04/02/2024)
 Last week I wrote the functional requirements.I will begin to develop a requirement. It is not a difficulty but we have not yet defined how we will develop the project, but we are still on schedule.
 
+# Week 3: (11/02/2024)
