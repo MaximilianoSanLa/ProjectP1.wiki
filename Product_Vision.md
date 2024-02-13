@@ -1,5 +1,5 @@
 # VISION:
-The idea is a to make a service on a website that offers the opportunity to administrate and visualize the medical record of your mascot. The products name would be PetPal and its a software designed for the administration of information. We are different from normal services because we share the clinical history that a pet has between vets.
+The idea is to make a service on a website that offers the opportunity to administrate and visualize the medical record of your mascot. The products name would be PetPal and it´s a software designed for the administration of information. We are different from normal services because we share the clinical history that a pet has between vets.
 
 ## Target Gruop
 * USERS: Veterinaries.
