@@ -1,0 +1,2 @@
+# First report(2/15/2024)
+We should continue using project management templates in order to guide and direct the place our project is headed. We should start dividing work in a clear way in order to avoid over work or lose of time and last but not least we should also program more weekly meetings in order to have a better synchronization as a team. We should stop trying to think ahead and focus on better defining the SRS in order to get a clear idea of what interfaces, user characteristics and other things to get started on the actually project.
