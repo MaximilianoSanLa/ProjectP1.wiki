@@ -53,6 +53,17 @@ Veterinarian: A person qualified to treat diseased or injured animals.
 
 # 3.Specific requirements
 ## 3.1 External Interfaces
+1. Sign in Interface  
+Must allow both clients and vets to access their accounts, for veterinarians to access that account they must input their account credentials such as username and password. The accuracy of these two data must exactly match the credentials that are in the database when they registered. This will allow them to use the other interfaces Veterinarian’s operations interface and Client’s operations interface depending on what type of profile they have. This process will take around 5s-10m. The data format of both the username and name must be a string. The command to send the information will be in the form of a button. Upon successful sign-in users will be redirected to the home page, in case of invalid credentials then users will get an error message. 
+
+2. Sign-up interface  
+Allow clients and vets to create an account to use the services already mentioned once you log in. The veterinarians or clients will input their information depending on their role. This process can take around 5m-15m. The formats of data that both clients and vets must input will only be strings. The command to send information for a sign up will be a button. At the end of this process, they see a message “Registration complete” once it's done correctly. 
+
+3. Veterinarian operations interface 
+Allow vets to take certain actions such as update report, report creation, view ratings, view appointments, create appointments, and modify appointments. Each of these actions will take 5s-10s to avoid user loss time. The format of information will vary depending on the action such as creating a report with file will not only take just a string but a whole file.  
+
+4. Client's operations interface 
+Allow clients to take certain actions such as register pets, view pets' info, view ratings, view appointments, create appointments, and modify appointments. Each of these actions will take 5s-10s to avoid user loss time. The format of information will vary depending on the action such as creating a file will not only take just a string but a whole file. 
 ## 3.2 Functions
 FR01: If the user or customer is not signed up, then the system shall show the user or client the credentials page. 
 
