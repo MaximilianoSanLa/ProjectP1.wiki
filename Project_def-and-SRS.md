@@ -114,7 +114,7 @@ SPR01: The system should be able to increase and decrease the number of resource
 
 SPR02: The number of available resources must be high enough to meet the system’s scalability demand. 
 
-DPR03: The system does not allow a veterinarian to attend to more than one client at a time and a client can't be attended by more than one veterinarian at a time.  
+SPR03: The system does not allow a veterinarian to attend to more than one client at a time and a client can't be attended by more than one veterinarian at a time.  
 
 SPR04: The system has a response time of 5 seconds for the user after a request, in case of DDOS attacks or bandwidth gets flooded the system will stop receiving communication requests without affecting users already using the system until bandwidth gets regulated.
  
