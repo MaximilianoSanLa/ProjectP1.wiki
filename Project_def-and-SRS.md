@@ -108,7 +108,7 @@ UR03: The app should be responsive and performant, with fast loading times and s
 
 UR04: Navigation elements such as menus, buttons, and links should be prominently displayed and labeled in a way that is easily understandable to users. 
 
-UR05: The system must have the ability to recover itself from hardware failures should happen. 
+UR05: UR05: The application will reduce the amount of complexity in terms of buttons and elements to not overwhelm the users. 
 ## 3.4 Performance Requirements
 SPR01: The system should be able to increase and decrease the number of resources in use, to serve an unlimited number of users. 
 
@@ -116,9 +116,9 @@ SPR02: The number of available resources must be high enough to meet the systemâ
 
 DPR03: The system does not allow a veterinarian to attend to more than one client at a time and a client can't be attended by more than one veterinarian at a time.  
 
-DPR04: The system has a response time of 5 seconds for the user after a request, in case of DDOS attacks or bandwidth gets flooded the system will stop receiving communication requests without affecting users already using the system until bandwidth gets regulated.
+SPR04: The system has a response time of 5 seconds for the user after a request, in case of DDOS attacks or bandwidth gets flooded the system will stop receiving communication requests without affecting users already using the system until bandwidth gets regulated.
  
-DPR05: A veterinarian can allocate an unlimited number of files to each report as needed and each file can only have a maximum size of 30 MB. 
+SPR05: A veterinarian can allocate an unlimited number of files to each report as needed and each file can only have a maximum size of 30 MB. 
 ## 3.5 Logical Database Requirements
 DBR01: To protect user information, a veterinarian is not capable of accessing any pet medical records until they have the agreement of the client, after the client stops using their services they will not have access to any future information concerning that pet. 
 
