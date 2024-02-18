@@ -108,7 +108,7 @@ UR03: The app should be responsive and performant, with fast loading times and s
 
 UR04: Navigation elements such as menus, buttons, and links should be prominently displayed and labeled in a way that is easily understandable to users. 
 
-UR05: UR05: The application will reduce the amount of complexity in terms of buttons and elements to not overwhelm the users. 
+UR05: The application will reduce the amount of complexity in terms of buttons and elements to not overwhelm the users. 
 ## 3.4 Performance Requirements
 SPR01: The system should be able to increase and decrease the number of resources in use, to serve an unlimited number of users. 
 
