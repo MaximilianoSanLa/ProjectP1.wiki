@@ -50,6 +50,7 @@ Résumé: A brief account of a person's education, qualifications, and previous 
 Veterinarian: A person qualified to treat diseased or injured animals. 
 
 # 2.References
+In comparison to our idea there is an application only focused on the veterinarians side and not the costumers. You can find more about it here https://www.vetport.com/ .  
 
 # 3.Specific requirements
 ## 3.1 External Interfaces
