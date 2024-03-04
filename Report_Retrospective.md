@@ -1,1 +1,2 @@
-None for now
+## 3/3/2024
+As a team we should keep meeting every week to check and coordinate work. We can improve by focusing in a single requirement instead of multiple ones. Bottleneck inside the team would be coordinating meeting times, in order to solve this we will set up meeting times a week earlier and have an emergency meeting time in case certain day is not available.
