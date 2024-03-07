@@ -7,5 +7,11 @@ Last week I wrote the functional requirements.I will begin to develop a requirem
 # Week 3: (11/02/2024)
 Last week I advanced in the deliverable and we record the video. This week we will make the requirements that are needed for next week. I had some issues while filling the deliverable because I didn't understood some things, but I ended up with something.
 
-# Week 4 (21//02/2024)
+# Week 4: (21/02/2024)
 Last week I make the menu of the page. This week I will start working on the second delivery. It was a little difficult tu make the menu because I used a template from bootstrap and I didn't knew how to merge it with Django, but at the end I manage to solve it.
+
+# Week 5: (25/02/2024)
+Last week we agreed on what each of us was going to work on for the new delivery. This week I will start working on the requirement I have for this delivery. For the moment I have no problems but probably next week I will have some.
+
+# Week 6: (06/03/2024)
+Last week I worked a little on the requirement. This week I will continue working on it because it has two different views, one for the user and one for the client. The problems I'm having are that I have a lot of work to do and I haven't had much time to work on this subject, I have to organize myself better but it's a little bit difficult.
