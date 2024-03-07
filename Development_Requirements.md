@@ -21,11 +21,11 @@
 
 11. The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user. 
 
-12. The web application should provide a calendar for future and present appointments to the user. 
+12. The system could notify the client about certain medications the pet needs. 
 
 13. If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. 
 
-14. The system could provide the clients recommendations about the services users offer with higher scores on their reviews. 
+14. 
 
 15. The system could provide the users with the ability to generate a résumé about the service(s) they offer. 
 
@@ -33,9 +33,9 @@
 
 17. The system could create a predictive model on the number of clients every day in a month for the user. 
 
-18. The system could notify the client about certain medications the pet needs. 
+18. 
 
-19. The system could let the client upload a picture of their pet on the pet's profile. 
+19.  
 
 20. If the user enters incorrect credentials during sign in, then the system could display an authentication error message. 
 
