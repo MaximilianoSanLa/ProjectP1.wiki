@@ -95,7 +95,7 @@ FR16: The system could provide the user with the ability to show their specialty
 
 FR17: The system could create a predictive model on the number of clients every day in a month for the user. 
 
-FR18: The system could notify the client about certain medications the pet needs. 
+FR18:
 
 FR19: 
 
