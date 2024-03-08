@@ -11,3 +11,4 @@ Last week I did the dating page. This week I will start working on the second re
 Last week we agreed on what we were each going to work on for the new delivery. This week I will start working on the requirements I have for this delivery. At the moment I have no problems but probably next week I will have some.
 
 ## WEEK 6:
+Last week I worked a little bit on the homeClient.html. This week I will continue working on it because it has many different views, one for the user and one for the client. The problems I'm having is that I have a lot of work and I haven't had much time to work on this issue.
