@@ -9,3 +9,5 @@ Last week I did the dating page. This week I will start working on the second re
 
 ## WEEK 5:
 Last week we agreed on what we were each going to work on for the new delivery. This week I will start working on the requirements I have for this delivery. At the moment I have no problems but probably next week I will have some.
+
+## WEEK 6:
