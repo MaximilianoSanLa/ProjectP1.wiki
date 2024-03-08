@@ -5,5 +5,6 @@ Last week I installed Django and I began to study how works this framework, this
 Last week, we worked with my team about the requirements. This week, we worked on the domain model, class model for databases and on delivery 1. Next week, I will be starting to work the coding of the website. This week, We have not had any problems with the project.
 
 ## WEEK 4:
-Last week
+Last week I did the dating page. This week I will start working on the second requirement. It was a bit difficult to make the appointment because I created a template from scratch and didn't know how to merge it with Django.
 
+## WEEK 5:
