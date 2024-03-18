@@ -34,7 +34,7 @@
 
 17. The system could create a predictive model on the number of clients every day in a month for the user. 
 
-18. 
+18. The system could provide a health care level for your pet.
 
 19. The system could notify the client about certain medications the pet needs. 
 
