@@ -21,7 +21,8 @@
 
 11. The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user. 
 
-12. The system could notify the client about certain medications the pet needs. 
+12. The system should provide a score system of the vet for the clients.
+
 
 13. If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. 
 
@@ -35,7 +36,7 @@
 
 18. 
 
-19.  
+19. The system could notify the client about certain medications the pet needs. 
 
 20. If the user enters incorrect credentials during sign in, then the system could display an authentication error message. 
 
