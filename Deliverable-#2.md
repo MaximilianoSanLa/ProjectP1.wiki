@@ -24,6 +24,6 @@
 
 # 4. Video
 
-https://youtu.be/TToxE9mWPPs
+[Video](https://youtu.be/TToxE9mWPPs)
 
 # 5. Project Management
