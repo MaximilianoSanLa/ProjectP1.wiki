@@ -15,3 +15,6 @@ Last week we agreed on what each of us was going to work on for the new delivery
 
 # Week 6: (06/03/2024)
 Last week I worked a little on the requirement. This week I will continue working on it because it has two different views, one for the user and one for the client. The problems I'm having are that I have a lot of work to do and I haven't had much time to work on this subject, I have to organize myself better but it's a little bit difficult.
+
+# Week 7: (13/03/2024)
+Last week I . This week I .
