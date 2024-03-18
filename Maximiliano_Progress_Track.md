@@ -10,3 +10,5 @@ Last week I worked on the backend of the project. This week I will make modifica
 Last week I made modifications to the database. This week I restructured the app in the project in order to get a better workflow and some progress on some requirements. Next week I will keep working on requirements and hopefully start paving the data analysis goals.
 # Week 6:(3/6/2024)
 Last week I worked on the back end for one of the requirements finishing it. This week I will continue working on requirements. Next week I will start working on data analysis.
+# Week 7:(3/13/2024)
+Last week I finished the front end for rating a vet. This I am working on data analysis. Next week I will work on connecting the different pages.
