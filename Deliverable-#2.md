@@ -6,6 +6,7 @@
 ![ComponentsDiagram drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/22aad18b-309e-4a9a-ae00-ef301084e06c)
 
 ## 1.3. Data Model
+![database](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/024a99f4-fb85-4b62-8cfa-947514ff8154)
 
 
 # 2. Mockups
