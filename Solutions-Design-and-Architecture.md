@@ -28,4 +28,7 @@
 [Video](https://youtu.be/TToxE9mWPPs)
 
 # 5. Project Management
+[WEEKLY MAX](https://github.com/MaximilianoSanLa/ProjectP1/wiki/Maximiliano_Progress_Track)
+[WEEKLY JACOBO](https://github.com/MaximilianoSanLa/ProjectP1/wiki/Jacobo_Progress_Track)
+[WEEKLY JUAN](https://github.com/MaximilianoSanLa/ProjectP1/wiki/JuanPablo_Progress_Track)
 [Tasks](https://github.com/MaximilianoSanLa/ProjectP1/wiki/Product_Vision)
