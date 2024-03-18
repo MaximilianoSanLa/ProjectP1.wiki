@@ -10,7 +10,7 @@
 9. After the clinical record is updated the system shall save the report on the database.
 10. The system shall provide the user and costumer the ability to create a new appointment with a veterinarian if and only if that time is not selected.
 11. The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user.
-12.  The system could notify the client about certain medications the pet needs.
+12.  The system should provide a score system of the vet for the clients.
 
 
 
