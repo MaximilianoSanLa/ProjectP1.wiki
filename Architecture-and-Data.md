@@ -22,9 +22,10 @@
 
 
 # 3. Repository
-
+[READ_ME](https://github.com/MaximilianoSanLa/ProjectP1?tab=readme-ov-file#projectp1)
 # 4. Video
 
 [Video](https://youtu.be/TToxE9mWPPs)
 
 # 5. Project Management
+[Tasks](https://github.com/MaximilianoSanLa/ProjectP1/wiki/Product_Vision)
