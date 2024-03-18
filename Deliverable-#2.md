@@ -6,6 +6,13 @@
 ## 1.3. Data Model
 
 # 2. Mockups
+![WhatsApp Image 2024-03-17 at 8 49 42 PM](https://github.com/MaximilianoSanLa/ProjectP1/assets/112095661/7cf62c73-6669-4ef5-91f2-a1a2b4742ed0)
+
+![WhatsApp Image 2024-03-17 at 8 50 01 PM](https://github.com/MaximilianoSanLa/ProjectP1/assets/112095661/33d90a37-b5fd-40d2-8909-3b984b39da31)
+
+![WhatsApp Image 2024-03-17 at 8 50 58 PM](https://github.com/MaximilianoSanLa/ProjectP1/assets/112095661/93f2fb50-ee8b-4bf4-ae8f-2f1b516a7c44)
+
+![WhatsApp Image 2024-03-17 at 8 51 12 PM](https://github.com/MaximilianoSanLa/ProjectP1/assets/112095661/8f061b53-ffee-4949-a7d3-d529ec253aac)
 
 # 3. Repository
 
