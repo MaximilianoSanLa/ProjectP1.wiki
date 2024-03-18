@@ -26,7 +26,7 @@
 
 13. If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. 
 
-14. 
+14. : The system should provide the client visualization on a management console with report views, appointment view, programming appointments, and the clinical history of pets they own.
 
 15. The system could provide the users with the ability to generate a résumé about the service(s) they offer. 
 
