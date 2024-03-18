@@ -83,7 +83,7 @@ FR10: The system shall provide the user and customer with the ability to create 
 
 FR11: The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user. 
 
-FR12: The system could notify the client about certain medications the pet needs.
+FR12: The system should provide a score system of the vet for the clients.
 
 FR13: If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. 
 
@@ -97,7 +97,7 @@ FR17: The system could create a predictive model on the number of clients every 
 
 FR18: The system could provide a health care level for your pet.
 
-FR19: The system should provide an average of the vet scores clients give.
+FR19: The system could notify the client about certain medications the pet needs.
 
 FR20: If the user enters incorrect credentials during sign in, then the system could display an authentication error message. 
 ## 3.3 Usability requirements
