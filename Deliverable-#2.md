@@ -1,9 +1,12 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
+![Deployment drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/09b97952-1f61-49e0-a627-591e4f2e0265)
 
 ## 1.2. Component Diagram
+![ComponentsDiagram drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/22aad18b-309e-4a9a-ae00-ef301084e06c)
 
 ## 1.3. Data Model
+
 
 # 2. Mockups
 ![WhatsApp Image 2024-03-17 at 8 49 42 PM](https://github.com/MaximilianoSanLa/ProjectP1/assets/112095661/7cf62c73-6669-4ef5-91f2-a1a2b4742ed0)
