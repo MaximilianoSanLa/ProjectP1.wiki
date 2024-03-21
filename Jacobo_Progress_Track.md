@@ -17,4 +17,7 @@ Last week we agreed on what each of us was going to work on for the new delivery
 Last week I worked a little on the requirement. This week I will continue working on it because it has two different views, one for the user and one for the client. The problems I'm having are that I have a lot of work to do and I haven't had much time to work on this subject, I have to organize myself better but it's a little bit difficult.
 
 # Week 7: (13/03/2024)
-Last week I . This week I .
+Last week I finished the requirement that I was supposed to complete. This week I will make small adjustments and maybe add something else. I had a little struggle doing some stuff on the front end mostly on the buttons of the css.
+
+# Week 8: (20/03/204)
+Last week I finished another requirement (clinical record view) and put some things on the requierement that I had already finished. This week I will travel. I was more fluent working on the front end so I had fewer problems.
