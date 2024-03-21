@@ -15,3 +15,6 @@ This week we had the feedback with the teacher and presented the pitch, now we w
 
 ## WEEK 7:
 Last week I worked a little bit on the homeClient.html. This week I will continue working on it because it has many different views, one for the user and one for the client. The problems I'm having is that I have a lot of work and I haven't had much time to work on this issue.
+
+## WEEK 8:
+Last week I started working on the functionality to be able to add pets from the pet-register page, this week I managed to finish the functionality but I had a difficulty related to the client id.
