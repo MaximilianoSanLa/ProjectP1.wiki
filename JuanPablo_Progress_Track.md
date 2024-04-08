@@ -18,3 +18,9 @@ Last week I worked a little bit on the homeClient.html. This week I will continu
 
 ## WEEK 8:
 Last week I started working on the functionality to be able to add pets from the pet-register page, this week I managed to finish the functionality but I had a difficulty related to the client id.
+
+## WEEK 9:
+Last week I finish working on the functionality to be able to add pets from the pet-register page, This week I will work on something new I came up with which is popups to fill out forms.
+
+## WEEK 10:
+Last week I worked on the register pet popup, I got the whole backend working, this week I will work on the front end of that popup.
