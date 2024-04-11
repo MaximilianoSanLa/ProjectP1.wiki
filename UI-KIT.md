@@ -1,8 +1,2 @@
-# 2. Corporate Image
-### 2.1. Logo
-
-### 2.2. Color Palette
-
-### 2.3. Slogan
-
-### 2.4.
+# UI KIT Image
+![UIKIT](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/352f4206-6d77-45b1-8622-0c804cd55f6d)
