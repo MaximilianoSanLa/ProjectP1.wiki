@@ -41,7 +41,7 @@ Average for vet ratings: Each veterinarian has an average rating on their profil
 User:
 Update Report: Allows a user to update a report they made previously
 
-Create Report: This allows a user to create a report.
+Create Report: This allows a user to create a report based on an appointment.
 
 Create Resume: This allows a user to create a resume for themselves.
 
