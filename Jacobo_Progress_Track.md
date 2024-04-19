@@ -22,14 +22,14 @@ Last week I finished the requirement that I was supposed to complete. This week 
 # Week 8: (20/03/2024)
 Last week I finished another requirement (clinical record view) and put some things on the requierement that I had already finished. This week I will travel. I was more fluent working on the front end so I had fewer problems.
 
-#Week 9: (27/03/2024)
+# Week 9: (27/03/2024)
 This week I was in Coveñas so I didn't work.
 
-#Week 10: (03/04/2024)
+# Week 10: (03/04/2024)
 This week I started working a little on my requirement. This week I will continue working on it. I didn't have problems because I didn't do much because I had some personal problems that didn't let me work much.
 
-#Week 11: (10/04/2024)
+# Week 11: (10/04/2024)
 This week I worked on my requirement and we were searching some things to add on our proyect. This week I'll finish my requirement and will try to work on another requirement. I had more than last week so I could advance more.
 
-#Week 12: (17/04/2024)
+# Week 12: (17/04/2024)
 I got a virus and couldn't get out of bed on the whole week. I'll start working again on Friday when I'm better.
