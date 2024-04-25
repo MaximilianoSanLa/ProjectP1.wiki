@@ -15,7 +15,7 @@
 
 8. The system shall provide the user with the ability to visualize appointments. 
 
-9. After the clinical record is updated, the system shall save the report on the database. 
+9. The system shall provide a graphic report on the amount of registered pets by race.
 
 10. The system shall provide the user and customer with the ability to create a new appointment with a veterinarian if and only if that time is not selected. 
 
