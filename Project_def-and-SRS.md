@@ -77,7 +77,7 @@ FR07: If the user or customer is not signed in, then the system shall show the u
 
 FR08: The system shall provide the user with the ability to visualize appointments. 
 
-FR09: After the clinical record is updated, the system shall save the report on the database. 
+FR09: The system shall provide a graphic report on the amount of registered pets by race.
 
 FR10: The system shall provide the user and customer with the ability to create a new appointment with a veterinarian if and only if that time is not selected. 
 
