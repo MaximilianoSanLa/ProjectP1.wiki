@@ -24,3 +24,25 @@ Last week I finish working on the functionality to be able to add pets from the 
 
 ## WEEK 10:
 Last week I worked on the register pet popup, I got the whole backend working, this week I will work on the front end of that popup.
+
+## WEEK 11:
+Last week I kept working on the pop up, it's a bit complicated because the JavaScript doesn't want to work as it should, this week I will try to fix it.
+
+## WEEK 12:
+Last week I was challenged to use the popup and integrate it well into the project, this week I am still not able to do it.
+
+## WEEK 13:
+I am trying to make the popups for the forms, what I plan to do to the project is to give a little life to the form pages so that they are not so empty.
+
+## WEEK 14:
+Last week I set myself the task of improving the form pages, this week I started organizing the create appointment page for the user, everything looks great and goes according to plan.
+
+## WEEK 15:
+I have already completed the whole create appointment page, I am very happy with the result, I will start modifying the other form (pet register).
+
+## WEEK 16:
+I had planned to fix the form but we are going to start the deployment issue and due to time issues it is very complicated for me to change the page again, what I will do is to help Maximiliano to organize the front end of his requirements.
+
+## WEEK 17:
+This week we will present the PVM of our application, we are having some difficulties to make the deployment because we decided to use some AWS services and it is a little complicated to use them, we are confident that by the day of delivery we will have it ready.
+
