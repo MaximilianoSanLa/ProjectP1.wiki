@@ -79,26 +79,36 @@ Management Console User: The management console for users that allows them to ac
 # Usability Analysis
 ## First Observation:
 Observation: Don't know when the appointment will and forgot when they programmed it.
+
 Improvement Action: Add a view to the appointments so that the user can tell when they have it programmed. 
+
 Implementation: Yes
 ## Second Observation:
 Observation: Client does not know what the checkbox in the pet registration means.
+
 Improvement:  Change the pet register so that the client can choose their mascot's gender instead of a checkbox.
+
 Implementation: No
 
 ## Third Observation:
 Observation: Client is incapable of knowing what went wrong with the pet registration.
+
 Improvement:  Add errors that show up in order to tell him what went wrong
+
 Implementation: No
 
 ## Fourth Observation:
 Observation: The function to add a date with the calendar scrolling through the years was too slow making the user feel impatience.  
+
 Improvement:  Make a faster scrolling for the years inside the calendar function.
+
 Implementation: No
 
 ## Fifth Observation:
 Observation: The log in screen is too small for the user.
+
 Improvement:  Make bigger inputs with a bigger letter size.
+
 Implementation: No
 
 
