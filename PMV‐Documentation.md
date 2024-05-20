@@ -30,3 +30,48 @@ Product Benefits: Accessible documents in any place, Fast and easy appointment p
 # System Design:
 ## Deployment View
 ![Deployment drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/09b97952-1f61-49e0-a627-591e4f2e0265)
+## 1.2. Implementation View
+![ComponentsDiagram drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/22aad18b-309e-4a9a-ae00-ef301084e06c)
+Client:
+
+Create clinical record: Creates a clinical record for a pet in order to track its progress.
+
+Management Console Client: A console that facilitates the access to different services.
+
+Rate Vet: Allows the client to access recent appointments and rate them.
+
+Medicine notifications: Notifies the client of medicines for their pet.
+
+Show vet specialities: Shows the different vet specialties to clients.
+
+View Vets: Shows different veterinarians depending on search.
+
+Client_User:
+
+Register: Allows both clients and users to create accounts.
+
+Create appointment: Allows both client and users to create appointments.
+
+Upload Files: Allows the users and clients to upload medical files to the medical history or reports.
+
+Visualize Clinical Record: Allows both clients and users to visualize clinical records.
+
+Log_in: Allows both clients and users to log into the platform.
+
+Visualize appointments: Allows clients and users to visualize appointments belonging to them.
+
+Data analysis on pets per breed: The system generates a graph for every different pet and breed.
+
+Display authentication error: Shows an error when users or clients log in or register in order to facilitate the log in or register process.
+
+Average for vet ratings: Each veterinarian has an average rating on their profile based on client ratings.
+
+User:
+Update Report: Allows a user to update a report they made previously
+
+Create Report: This allows a user to create a report based on an appointment.
+
+Create Resume: This allows a user to create a resume for themselves.
+
+Management Console User: The management console for users that allows them to access their services easily.
+
