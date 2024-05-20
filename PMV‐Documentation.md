@@ -1,6 +1,6 @@
 # Requirementidentifier | Requirement | Developed (Yes / No)
 -- | -- | --
-### FR01 | If the user or customer is not signed up, then the system shall show the user or client the credentials page. | Yes
+# FR01 | If the user or customer is not signed up, then the system shall show the user or client the credentials page. | Yes
 ### FR02 | After the profile of a pet is created the system shall create a clinical record for the pet. | Yes
 ### FR03 | While a pet is in the middle of an appointment the system shall provide the user the ability to create a report for that pet. | Yes
 ### FR04 | If the pet has been registered, then the system shall provide the user and customer with the ability to visualize a clinical record for the pet. | Yes
