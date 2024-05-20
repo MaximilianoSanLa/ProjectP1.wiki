@@ -26,10 +26,22 @@ Last week I finished another requirement (clinical record view) and put some thi
 This week I was in Coveñas so I didn't work.
 
 # Week 10: (03/04/2024)
-This week I started working a little on my requirement. This week I will continue working on it. I didn't have problems because I didn't do much because I had some personal problems that didn't let me work much.
+Last week I started working a little on my requirement. This week I will continue working on it. I didn't have problems because I didn't do much because I had some personal problems that didn't let me work much.
 
 # Week 11: (10/04/2024)
-This week I worked on my requirement and we were searching some things to add on our proyect. This week I'll finish my requirement and will try to work on another requirement. I had more than last week so I could advance more.
+Last week I worked on my requirement and we were searching some things to add on our proyect. This week I'll finish my requirement and will try to work on another requirement. I had more than last week so I could advance more.
 
 # Week 12: (17/04/2024)
 I got a virus and couldn't get out of bed on the whole week. I'll start working again on Friday when I'm better.
+
+# Week 13: (24/04/2024)
+Last week I finished my requirement. This week we will make the presentation of the delivery #3, and will continue woorking next week because I have other exams. We had some trouble with the project but we were able to pull it off.
+
+# Week 14: (01/05/2024)
+Last week I started working on my requirement and making some changes on other ones. This week I will try to finish my requirement. I had no trouble because I was repeating things that I did on my last requirement.
+
+# Week 15: (08/05/2024)
+Last week I finished my requirement. This week I will see if there is anything else I can do. I had some trouble with the time, in this moment of the semester I'm really busy.
+
+# Week 16: (15/05/2024)
+Last week I didn't work because I had other exams. This week we will finish all we need to do our final presentation. Same as last week, my problem was the time and a trip I made that cost me time.
