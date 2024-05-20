@@ -19,3 +19,12 @@
 ### FR18 | The system could provide a health care level for your pet. | No
 ### FR19 | The system could notify the client about certain medications the pet needs. | No
 ### FR20 | If the user enters incorrect credentials during sign in, then the system could display an authentication error message. | Yes
+# Infographic
+PetPal
+Authors: Maximiliano, Juan Pablo, Jacobo					University:EAFIT
+Problem: Pet owners have hard times finding new veterinarians and keeping medical records on hand. 
+Product Description: A web application that allows users to access their pet’s medical records at any time and program appointments in any place at any time.
+Innovation: Virtual appointment programming.
+Differentiators: The clients have more access to their pets medical records.
+Product Benefits: Accessible documents in any place, Fast and easy appointment programming, and fast and simple access to veterinarian profiles.
+
