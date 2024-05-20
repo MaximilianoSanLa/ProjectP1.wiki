@@ -27,4 +27,6 @@ Product Description: A web application that allows users to access their pet’s
 Innovation: Virtual appointment programming.
 Differentiators: The clients have more access to their pets medical records.
 Product Benefits: Accessible documents in any place, Fast and easy appointment programming, and fast and simple access to veterinarian profiles.
-# Deployment View:
+# System Design:
+## Deployment View
+![Deployment drawio](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/09b97952-1f61-49e0-a627-591e4f2e0265)
