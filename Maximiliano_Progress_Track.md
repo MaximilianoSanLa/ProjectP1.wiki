@@ -20,3 +20,14 @@ Last week I worked on connecting different pages to each other. This week I will
 Last week I worked on veterinarian accepting appointments. This week I will work on setting up the AWS VPC environment. Next week I will get started on backend stuff like authentication keys and stuff for log in.
 # Week 11:(4/10/2024)
 Last week I worked on authentication keys. This week I will work on authentication keys. Next week I will get started on development on the front end for log in.
+# Week 12:(4/17/2024)
+Last week I worked on authentication keys with decoding and stuff. This week I will work on making the front for the login and register. Next I will work on routing traffic.
+# Week 13:(4/24/2024)
+Last week I decided to use amazons Cognito hosted zone instead of working on the front end. This week I will create an ELB with a hosted zone policy to route traffic. Next week I will work on the AMI.
+# Week 14:(5/01/2024)
+Last week I made an ELB with a hosted zone policy to route traffic. This week I will launch an http version of our in an amazon Linux machine (ec2) and make an AMI if everything is working or just debug. Next week I will work migrating our database or just changing it to the new user model we are using.
+# Week 15:(5/08/2024)
+
+# Week 16:(5/15/2024)
+
+# Week 17:(5/21/2024)
