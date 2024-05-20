@@ -1,24 +1,44 @@
 # Requirementidentifier | Requirement | Developed (Yes / No)
-### FR01 | If the user or customer is not signed up, then the system shall show the user or client the credentials page. | Yes
-### FR02 | After the profile of a pet is created the system shall create a clinical record for the pet. | Yes
-### FR03 | While a pet is in the middle of an appointment the system shall provide the user the ability to create a report for that pet. | Yes
-### FR04 | If the pet has been registered, then the system shall provide the user and customer with the ability to visualize a clinical record for the pet. | Yes
-### FR05 | If a created report belongs to the user, then the system shall provide the user the ability to modify that report. | Yes
-### FR06 | While the user is creating a report the system shall provide the user the ability to upload files to a report. | No
-### FR07 | If the user or customer is not signed in, then the system shall show the user or client the credentials page. | Yes
-### FR08 | The system shall provide the user with the ability to visualize appointments. | Yes
-### FR09 | The system shall provide a graphic report on the amount of registered pets by race. | Yes
-### FR10 | The system shall provide the user and customer with the ability to create a new appointment with a veterinarian if and only if that time is not selected. | Yes
-### FR11 | The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user. | Yes
-### FR12 | The system should provide a score system of the vet for the clients. | Yes
-### FR13 | If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. | Yes
-### FR14 | The system should provide the client visualization on a management console with report views, appointment view, programming appointments, and the clinical history of pets they own. | Yes
-### FR15 | The system could provide the users with the ability to generate a résumé about the service(s) they offer. | No
-### FR16 | The system could provide the user with the ability to show their specialty in their profile. | No
-### FR17 | The system could create a predictive model on the number of clients every day in a month for the user. | No
-### FR18 | The system could provide a health care level for your pet. | No
-### FR19 | The system could notify the client about certain medications the pet needs. | No
-### FR20 | If the user enters incorrect credentials during sign in, then the system could display an authentication error message. | Yes
+FR01 | If the user or customer is not signed up, then the system shall show the user or client the credentials page. | Yes
+
+FR02 | After the profile of a pet is created the system shall create a clinical record for the pet. | Yes
+
+FR03 | While a pet is in the middle of an appointment the system shall provide the user the ability to create a report for that pet. | Yes
+
+FR04 | If the pet has been registered, then the system shall provide the user and customer with the ability to visualize a clinical record for the pet. | Yes
+
+FR05 | If a created report belongs to the user, then the system shall provide the user the ability to modify that report. | Yes
+
+FR06 | While the user is creating a report the system shall provide the user the ability to upload files to a report. | No
+
+FR07 | If the user or customer is not signed in, then the system shall show the user or client the credentials page. | Yes
+
+FR08 | The system shall provide the user with the ability to visualize appointments. | Yes
+
+FR09 | The system shall provide a graphic report on the amount of registered pets by race. | Yes
+
+FR10 | The system shall provide the user and customer with the ability to create a new appointment with a veterinarian if and only if that time is not selected. | Yes
+
+FR11 | The system should provide visualization on the management console with report creation, appointments view, report viewing, and patients overview to the user. | Yes
+
+FR12 | The system should provide a score system of the vet for the clients. | Yes
+
+FR13 | If the client had an appointment with the user, then the system should provide the client with the ability to make a review on that appointment. | Yes
+
+FR14 | The system should provide the client visualization on a management console with report views, appointment view, programming appointments, and the clinical history of pets they own. | Yes
+
+FR15 | The system could provide the users with the ability to generate a résumé about the service(s) they offer. | No
+
+FR16 | The system could provide the user with the ability to show their specialty in their profile. | No
+
+FR17 | The system could create a predictive model on the number of clients every day in a month for the user. | No
+
+FR18 | The system could provide a health care level for your pet. | No
+
+FR19 | The system could notify the client about certain medications the pet needs. | No
+
+FR20 | If the user enters incorrect credentials during sign in, then the system could display an authentication error message. | Yes
+
 # Infographic:
 PetPal
 Authors: Maximiliano, Juan Pablo, Jacobo					University:EAFIT
