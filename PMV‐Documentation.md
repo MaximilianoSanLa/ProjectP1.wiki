@@ -74,4 +74,5 @@ Create Report: This allows a user to create a report based on an appointment.
 Create Resume: This allows a user to create a resume for themselves.
 
 Management Console User: The management console for users that allows them to access their services easily.
-
+## 1.3. Data Model
+![database](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/024a99f4-fb85-4b62-8cfa-947514ff8154)
