@@ -78,7 +78,7 @@ Management Console User: The management console for users that allows them to ac
 ![database](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/024a99f4-fb85-4b62-8cfa-947514ff8154)
 # Usability Analysis
 ## First Observation:
-Observation: Don't know when the appointment will and forgot when they programmed it.
+Observation: The client doesn't forgot when the appointment will happen and they didn't write down when it was going to be.
 
 Improvement Action: Add a view to the appointments so that the user can tell when they have it programmed. 
 
