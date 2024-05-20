@@ -76,3 +76,17 @@ Create Resume: This allows a user to create a resume for themselves.
 Management Console User: The management console for users that allows them to access their services easily.
 ## 1.3. Data Model
 ![database](https://github.com/MaximilianoSanLa/ProjectP1/assets/104327901/024a99f4-fb85-4b62-8cfa-947514ff8154)
+# Usability Analysis
+
+
+# Future work
+First, a future work around for the development we just completed would be to complete the requirements we missed. It is important to remember that this application is a minimum viable product (MVP), which means that we have created a working version with the basic features needed to meet the initial goals. However, we know that there is still a lot of potential to expand and improve this project.
+
+In the next phase of development, we will focus on refining the database. This will involve re-profiling to optimize performance and ensure that data is managed more efficiently and securely. We will also restructure the views of each user to improve the user experience, making navigation more intuitive and personalized.
+
+In addition, one of the key aspects we plan to integrate more deeply is analytics. Currently, we collect a significant amount of data provided by customers, but we believe this information can be further exploited. Advanced analytics integration will enable companies offering pet services to gain valuable insights into user behavior and preferences. This will not only improve strategic decision making, but could also open up new business opportunities.
+
+In conclusion, although our current application meets the basic objectives as an MVP, we are aware that it can evolve much further. Adding new functionalities and continuously improving existing ones will be crucial to maximize the value we offer to our users and businesses in the pet services sector.
+# Repository
+https://github.com/MaximilianoSanLa/ProjectP1
+# Video
