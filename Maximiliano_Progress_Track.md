@@ -27,7 +27,8 @@ Last week I decided to use amazons Cognito hosted zone instead of working on the
 # Week 14:(5/01/2024)
 Last week I made an ELB with a hosted zone policy to route traffic. This week I will launch an http version of our in an amazon Linux machine (ec2) and make an AMI if everything is working or just debug. Next week I will work migrating our database or just changing it to the new user model we are using.
 # Week 15:(5/08/2024)
-
+Last week I made an http version of our project on an EC2 instance. This week I will migrate our database moving to the new user type. Next week I will work on testing with real users.
 # Week 16:(5/15/2024)
-
-# Week 17:(5/21/2024)
+Last week I migrated our database. This week I will test the software product with real users. Next week I will work on setting up an https connection.
+# Week 17:(5/20/2024)
+Last week I tested the software with real users. This week I will generate an https connection. This week will most likely be the last week of development. 
